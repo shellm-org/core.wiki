@@ -1,4 +1,4 @@
-- [Download](Home#download)
+1. [Download](Home#download)
 - [Installation](Home#installation)
 - [Basic usage](Home#basic-usage)
 - [Configuration](Home#configuration)
@@ -14,6 +14,9 @@
   - [Script data](Writing-scripts#script-data)
 - [Sensitive data](Sensitive-data)
 - [Standalone scripts](Standalone-scripts)
+
+---
+
 - [Documentation](Documentation)
 - [Libraries](Libraries)
   - [Input](Input)

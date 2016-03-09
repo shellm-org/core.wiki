@@ -1,6 +1,8 @@
-Welcome to the shellm wiki!
+# Welcome to the shellm wiki!
 
-- [Download](Home#download)
+Here are some steps to get started.
+
+1. [Download](Home#download)
 - [Installation](Home#installation)
 - [Basic usage](Home#basic-usage)
 - [Configuration](Home#configuration)
@@ -16,6 +18,9 @@ Welcome to the shellm wiki!
   - [Script data](Writing-scripts#script-data)
 - [Sensitive data](Sensitive-data)
 - [Standalone scripts](Standalone-scripts)
+
+---
+
 - [Documentation](Documentation)
 - [Libraries](Libraries)
   - [Input](Input)
