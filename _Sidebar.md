@@ -14,6 +14,7 @@
   - [Script data](Writing-scripts#script-data)
 - [Sensitive data](Sensitive-data)
 - [Standalone scripts](Standalone-scripts)
+- [Documentation](Documentation)
 - [Libraries](Libraries)
   - [Input](Input)
   - [Output](Output)

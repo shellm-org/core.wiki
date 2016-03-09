@@ -3,7 +3,6 @@ thanks to shellman, the documentation system of shellm.
 
 - [Syntax](#syntax)
 - [Tags](#tags)
-- [Example](#example)
 
 ## Syntax
 
@@ -93,7 +92,3 @@ Tag        | Multi-line | Multiple | Description
 `synopsis` | ✓          |          | The synopsis of the script.
 `todo`     | ✓          | ✓        | A TODO note to the potential developers reading documentation.
 `version`  |            |          | The version of the script.
-
-## Example
-
-As an example, look at the code of the script [shellman](https://github.com/pawamoy/shellm/blob/master/bin/shellman)!
