@@ -1,6 +1,5 @@
-# shellman
-
-shellman is the documentation system of shellm.
+Documentation of your scripts and libraries is achieved
+thanks to shellman, the documentation system of shellm.
 
 - [Syntax](#syntax)
 - [Tags](#tags)
@@ -73,13 +72,14 @@ Tag        | Multi-line | Multiple | Description
 `date`     |            |          | The date of the first release of the script.
 `depends`  |            |          | The dependencies to other files.
 `desc`     | ✓          |          | The multi-line description of the script.
+`echo`     | ✓          | ✓        | For a function: what is printed on stdout.
 `env`      | ✓          | ✓        | The environment variables affected by the script.
 `example`  | ✓          | ✓        | An example of usage.
 `exit`     | ✓          | ✓        | Information about the exit status code.
 `file`     |            |          | The name of the script. It must match the file name.
 `files`    | ✓          | ✓        | The files affected by the script.
 `fn`       |            | ✓        | A function prototype.
-`host`     |            | ✓        | The line is read only on given host (see [Host](Hosts)).
+`host`     |            | ✓        | The line is only sourced on given host. See [Hosts](Hosts).
 `issue`    | ✓          | ✓        | A note about a known issue.
 `license`  |            |          | The license under which the script is released.
 `note`     | ✓          | ✓        | A note to the documentation readers.
@@ -87,7 +87,7 @@ Tag        | Multi-line | Multiple | Description
 `package`  |            |          | The dependencies to external programs.
 `param`    |            | ✓        | A function option.
 `pre`      |            | ✓        | A function precondition.
-`return`   |            | ✓        | A function return code or output.
+`return`   |            | ✓        | A function return code and explanation.
 `section`  |            | ✓        | A tag to define a custom section.
 `seealso`  |            | ✓        | A reference to another function or script.
 `synopsis` | ✓          |          | The synopsis of the script.
