@@ -43,7 +43,7 @@ Tags have two properties:
 ## New lines are ignored (text is concatenated), unless you add
 ## empty documentation lines, like the following:
 ##
-## This empty line will be considered as what it is: an empty line.
+## Tha above empty line will be considered as what it is: an empty line.
 ## The contents stop when the next line does not begin with ##.
 
 ## This documentation line will be ignored because it has no tag attached.
