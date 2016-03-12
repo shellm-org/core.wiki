@@ -1,7 +1,14 @@
+Here are some steps to get started.
+
 1. [Download](Home#download)
 - [Installation](Home#installation)
 - [Basic usage](Home#basic-usage)
 - [Configuration](Home#configuration)
+
+---
+
+Advanced usage
+
 - [Library inclusion](Library-inclusion)
   - [Function libraries](Library-inclusion#function-libraries)
   - [Environment libraries](Library-inclusion#environment-libraries)
@@ -17,11 +24,8 @@
 
 ---
 
+More exhaustive documentation
+
 - [Documentation](Documentation)
+- [Scripts](Scripts)
 - [Libraries](Libraries)
-  - [Input](Input)
-  - [Output](Output)
-  - [String](String)
-  - [File](File)
-  - [Log](Log)
-  - [Flow](Flow)

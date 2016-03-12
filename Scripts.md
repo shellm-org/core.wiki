@@ -1,0 +1,7 @@
+- [`new`](Scripts#new)
+- [`mod`](Scripts#mod)
+- [`ren`](Scripts#ren)
+- [`del`](Scripts#del)
+- [`dbg`](Scripts#dbg)
+- [`xrun`](Scripts#xrun)
+- [`standalone`](Scripts#standalone)
