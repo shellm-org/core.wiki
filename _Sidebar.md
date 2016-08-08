@@ -2,8 +2,9 @@ Here are some steps to get started.
 
 1. [Download](Home#download)
 - [Installation](Home#installation)
-- [Basic usage](Home#basic-usage)
+- [Quick concept](Home#quick-concept)
 - [Configuration](Home#configuration)
+- [Basic usage](Home#basic-usage)
 
 ---
 
@@ -21,11 +22,3 @@ Advanced usage
   - [Script data](Writing-scripts#script-data)
 - [Sensitive data](Sensitive-data)
 - [Standalone scripts](Standalone-scripts)
-
----
-
-More exhaustive documentation
-
-- [Documentation](Documentation)
-- [Scripts](Scripts)
-- [Libraries](Libraries)
