@@ -78,7 +78,6 @@ Tag        | Multi-line | Multiple | Description
 `file`     |            |          | The name of the script. It must match the file name.
 `files`    | ✓          | ✓        | The files affected by the script.
 `fn`       |            | ✓        | A function prototype.
-`host`     |            | ✓        | The line is only sourced on given host. See [Hosts](Hosts).
 `issue`    | ✓          | ✓        | A note about a known issue.
 `license`  |            |          | The license under which the script is released.
 `note`     | ✓          | ✓        | A note to the documentation readers.

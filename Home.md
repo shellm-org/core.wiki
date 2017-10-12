@@ -17,7 +17,6 @@ Advanced usage
   - [Environment libraries](Library-inclusion#environment-libraries)
 - [Writing libraries](Writing-libraries)
   - [Documenting libraries](Writing-libraries#documenting-libraries)
-  - [Restricting hosts](Writing-libraries#restricting-hosts)
 - [Writing scripts](Writing-scripts)
   - [Documenting scripts](Writing-scripts#documenting-scripts)
   - [Initialization](Writing-scripts#initialization)
