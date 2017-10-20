@@ -1,17 +1,15 @@
 Here are some steps to get started.
 
 1. [Download](Home#download)
-- [Installation](Home#installation)
-- [Quick concept](Home#quick-concept)
-- [Configuration](Home#configuration)
-- [Basic usage](Home#basic-usage)
-- [Example](Home#example)
+2. [Installation](Home#installation)
+3. [Quick concept](Home#quick-concept)
+4. [Configuration](Home#configuration)
+5. [Basic usage](Home#basic-usage)
+6. [Example](Home#example)
 
 ---
 
-Advanced usage
-
-- WIP
+Advanced usage (WIP)
 
 ---
 

@@ -10,9 +10,7 @@ Here are some steps to get started.
 
 ---
 
-Advanced usage
-
-- WIP
+Advanced usage (WIP)
 
 ---
 
