@@ -26,8 +26,8 @@ Comprehensive documentation
   - [init](Compdoc#init)
   - [install-requirements](Compdoc#install-requirements)
   - [load](Compdoc#load)
-  - [modify](Compdoc#modify)
   - [new](Compdoc#new)
+  - [open](Compdoc#open)
   - [rename](Compdoc#rename)
   - [run](Compdoc#run)
 
@@ -120,13 +120,12 @@ Some of the already available subcommands are:
 - `delete`: delete a file in your `bin` directory.
 - `init`: create a new project skeleton.
 - `load`: load a specific profile.
-- `modify`: open an existing script or library file for edition.
+- `open`: open an existing script or library file for edition.
 - `new`: create a new script in your `bin` directory from a template,
   open it for modification and make it executable. The script will already be
   accessible on the command line.
 - `rename`: rename an existing file in your `bin` directory.
-- `run`: run a script by preloading the default profile.
 
 ---
 
-See advanced usage and [comprehensive documentation](Compdoc) for more information.
+See [advanced usage](Advanced) and [comprehensive documentation](Compdoc) for more information.

@@ -25,7 +25,7 @@ Comprehensive documentation
   - [init](Compdoc#init)
   - [install-requirements](Compdoc#install-requirements)
   - [load](Compdoc#load)
-  - [modify](Compdoc#modify)
   - [new](Compdoc#new)
+  - [open](Compdoc#open)
   - [rename](Compdoc#rename)
   - [run](Compdoc#run)
