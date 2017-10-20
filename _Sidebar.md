@@ -5,19 +5,27 @@ Here are some steps to get started.
 - [Quick concept](Home#quick-concept)
 - [Configuration](Home#configuration)
 - [Basic usage](Home#basic-usage)
+- [Example](Home#example)
 
 ---
 
 Advanced usage
 
-- [Library inclusion](Library-inclusion)
-  - [Function libraries](Library-inclusion#function-libraries)
-  - [Environment libraries](Library-inclusion#environment-libraries)
-- [Writing libraries](Writing-libraries)
-  - [Documenting libraries](Writing-libraries#documenting-libraries)
-- [Writing scripts](Writing-scripts)
-  - [Documenting scripts](Writing-scripts#documenting-scripts)
-  - [Initialization](Writing-scripts#initialization)
-  - [Script data](Writing-scripts#script-data)
-- [Sensitive data](Sensitive-data)
-- [Standalone scripts](Standalone-scripts)
+- WIP
+
+---
+
+Comprehensive documentation
+
+- [shellm command](Comprehensive-documentation#shellm)
+- [shellm subcommands](Comprehensive-documentation#shellm-subcommands)
+  - [daemon](Comprehensive-documentation#daemon)
+  - [debug](Comprehensive-documentation#debug)
+  - [delete](Comprehensive-documentation#delete)
+  - [init](Comprehensive-documentation#init)
+  - [install-requirements](Comprehensive-documentation#install-requirements)
+  - [load](Comprehensive-documentation#load)
+  - [modify](Comprehensive-documentation#modify)
+  - [new](Comprehensive-documentation#new)
+  - [rename](Comprehensive-documentation#rename)
+  - [run](Comprehensive-documentation#run)
