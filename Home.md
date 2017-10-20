@@ -1,5 +1,4 @@
 # Welcome to the shellm wiki!
-
 Here are some steps to get started.
 
 1. [Download](Home#download)
@@ -25,38 +24,60 @@ Advanced usage
 - [Standalone scripts](Standalone-scripts)
 
 # Download
-
 For now shellm is only on GitHub:
 
-`git clone https://github.com/Pawamoy/shellm.git`
+`git clone https://github.com/Pawamoy/shellm.git ~/.shellm`
 
 # Installation
-
-An installation script is available in the root folder:
+Shellm does not need to be installed: once you cloned it, you just have to
+source it from your `.bashrc` or other similar shell entry points.
 
 ```bash
-cd shellm
-./install.sh
+# at the end of .bashrc
+. ~/.shellm/init.sh
 ```
-It will simply install its dependencies
-(like [shellman](https://github.com/Pawamoy/shellman)),
-and let you choose how you want to use it (at startup/invocation).
-It will also offer to clone your shellm user repository (see the following
-section for more details), or create an empty one.
 
 # Quick concept
+The purpose of shellm is to help you manage your scripts easily. To do so,
+it will initialize a skeleton folder for you to put all your shell stuff:
+scripts, functions, aliases, environment variables, etc.
 
-The purpose of shellm is to help you manage your scripts easily. A directory
-within the shellm tree will be accessible by the PATH, this is where your
-scripts will be stored. Then, simple commands will let you create, open, rename,
-delete and debug the scripts in this directory. We will call this directory
-"shellm user directory" or "shellm user repository".
+The folder will look like that (replacing USER with your username):
+
+```
+shellm-USER
+├── bin/
+├── data/
+├── lib/
+├── man/
+└── profile
+```
+
+Your scripts will go to `bin` while your libraries will go to `lib`.
+Man pages will go to `man`, and if your scripts use the disk space to
+manipulate data, these data will be stored in the `data` folder.
+
+The `profile` file is like your `.bashrc`, but for shellm: it
+tells what libraries you want to load at each terminal startup. It's a simple
+shell script like the following:
+
+```bash
+include "env/hello.sh"
+```
+
+This profile would just source the file `shellm-USER/lib/env/hello.sh` into
+your shell environment. You can customize it at your wish, and you can create
+other profiles.
+
+<!-- TODO: finish updating this -->
+
 
 The goal is that you can bring on a USB or clone your working environment on a
 new computer/host in an instant, and play through the command line as if you
 were at home! All your stuff, scripts, functions, aliases, environment
-variables, will be in same place. You just have to make a git repo of it, and
-voilà, you just synchronized all your working environments across your machines!
+variables, will be in the same folder. You just have to make a git repo of it,
+and voilà, you just synchronized all your working environments across your
+machines!
 
 Not only shellm will help you manage and sync your environment, it will also
 help you write your scripts and functions libraries. Indeed, it provides a
@@ -79,13 +100,12 @@ as your scripts run into subprocesses.
 
 Another benefit of shellm is that you will no longer have to write things in
 your shell configuration file (`.bashrc` for example). The only thing you will
-have to do at shell start is to declare shellm's location and load it!
+have to do at shell start is to load shellm and your personal environment!
 All the rest will be sourced from another file within shellm itself. Of course,
 you are not forced to do so and can do things your own way.
 
 
 # Configuration
-
 No configuration needed! You can just start using it without changing anything.
 You just have to load shellm in your interactive shell, so your scripts have
 access to the library functions: `ndef`, `define` and `include`. As said in
@@ -142,7 +162,6 @@ export LIBPATH="${shellm}/usr/lib:${shellm}/lib"
 
 
 # Basic usage
-
 Once shellm is loaded, some scripts will be available on the command line.
 These scripts are:
 
