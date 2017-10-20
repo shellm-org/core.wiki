@@ -2,11 +2,11 @@
 Here are some steps to get started.
 
 1. [Download](Home#download)
-- [Installation](Home#installation)
-- [Quick concept](Home#quick-concept)
-- [Configuration](Home#configuration)
-- [Basic usage](Home#basic-usage)
-- [Example](Home#example)
+2. [Installation](Home#installation)
+3. [Quick concept](Home#quick-concept)
+4. [Configuration](Home#configuration)
+5. [Basic usage](Home#basic-usage)
+6. [Example](Home#example)
 
 ---
 
@@ -79,8 +79,8 @@ include "env/hello.sh"
 This profile would just source the file `shellm-USER/lib/env/hello.sh` into
 your shell environment. You can customize it at your wish, as well as create
 other profiles. You will then be able to load a specific profile with
-`shellm load PROFILE`. You can find more information on profiles in the
-[comprehensive documentation](Compdoc)
+`shellm load PROFILE`. You can find more information about profiles in the
+[comprehensive documentation](Compdoc).
 
 Shellm provides a simple C-like include feature for libraries. When you write a
 library file, just surround the contents with something like:
