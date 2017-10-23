@@ -126,4 +126,5 @@ Some of the already available subcommands are:
 
 ---
 
-See [advanced usage](Advanced) and [comprehensive documentation](Compdoc) for more information.
+See [advanced usage](Advanced) and [comprehensive documentation](Compdoc)
+for more information.
