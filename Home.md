@@ -104,7 +104,9 @@ environment variables. More information in the
 Shellm provides a command named `shellm`, as well as subcommands. You can call
 them with `shellm SUBCOMMAND [ARGS]`. If shellm can find a command named
 shellm-SUBCOMMAND, it will execute it. If not, if will simply run the provided
-SUBCOMMAND in the shellm user directory (where your profile is).
+SUBCOMMAND in your shellm user directory (where your profile is). For example:
+`shellm vim bin/my-script` will run `vim bin/my-script` in your shellm user
+directory.
 
 It also means that you can add subcommands to shellm by simply declaring a new
 function, for example `shellm-do-this`, or adding a script in the path called
