@@ -20,13 +20,10 @@ Comprehensive documentation
 - [shellm subcommands](Compdoc#shellm-subcommands)
   - [daemon](Compdoc#daemon)
   - [debug](Compdoc#debug)
-  - [delete](Compdoc#delete)
   - [init](Compdoc#init)
   - [install-requirements](Compdoc#install-requirements)
   - [load](Compdoc#load)
   - [new](Compdoc#new)
-  - [open](Compdoc#open)
-  - [rename](Compdoc#rename)
   - [run](Compdoc#run)
 
 # Download

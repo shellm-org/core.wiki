@@ -4,15 +4,11 @@
 - [shellm subcommands](Compdoc#shellm-subcommands)
   - [daemon](Compdoc#daemon)
   - [debug](Compdoc#debug)
-  - [delete](Compdoc#delete)
   - [init](Compdoc#init)
   - [install-requirements](Compdoc#install-requirements)
   - [load](Compdoc#load)
   - [new](Compdoc#new)
-  - [open](Compdoc#open)
-  - [rename](Compdoc#rename)
   - [run](Compdoc#run)
-
 ---
 
 ## `shellm`
@@ -27,13 +23,10 @@ WIP
 
 - [daemon](Compdoc#daemon)
 - [debug](Compdoc#debug)
-- [delete](Compdoc#delete)
 - [init](Compdoc#init)
 - [install-requirements](Compdoc#install-requirements)
 - [load](Compdoc#load)
 - [new](Compdoc#new)
-- [open](Compdoc#open)
-- [rename](Compdoc#rename)
 - [run](Compdoc#run)
 
 ---
@@ -115,20 +108,6 @@ the current instruction when using -x option.
 
 ---
 
-### `delete`
-
-**shellm-delete** - delete a file or a directory in your shellm bin/lib directory
-#### Usage
-`shellm-delete [-p] FILE|DIR`  
-
-#### Options
-- `-p, --purge`:
-  Also delete the data directory in shellm data
-- `-h, --help`:
-  Prints this help and exit
-
----
-
 ### `init`
 
 WIP
@@ -165,30 +144,6 @@ This script creates a new file in your shellm/usr/bin directory,
 makes it executable, writes some lines in it, like the shebang
 #!/bin/bash, documentation lines and others, then
 opens it for you to write the rest of the code.
-
-#### Options
-- `-h, --help`:
-  Prints this help and exit
-
----
-
-### `open`
-
-**shellm-open** - open a file in shellm/bin or shellm/lib
-#### Usage
-`shellm-open FILENAME [EDITOR] | -h`  
-
-#### Options
-- `-h, --help`:
-  Prints this help and exit
-
----
-
-### `rename`
-
-**shellm-rename** - rename a file
-#### Usage
-`shellm-rename FILENAME NEW_NAME`  
 
 #### Options
 - `-h, --help`:
