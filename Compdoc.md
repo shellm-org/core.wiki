@@ -104,7 +104,8 @@ and print the script to stdout.
 #### Environment variables
 - `PS4`:
   Debugger prompt. This is the prefix that bash prepends to
-the current instruction when using -x option.
+  the current instruction when using -x option. Example:
+  `PS4='°\033[;37m(\033[;1;36m${BASH_SOURCE##*/}\033[;37m:\033[;1;34m${LINENO}\033[;37m):\033[;0;39m${FUNCNAME[0]}> '` (without colors: `PS4='°(${BASH_SOURCE##*/}:${LINENO}):${FUNCNAME[0]}> ')`).
 
 ---
 

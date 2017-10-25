@@ -103,23 +103,21 @@ environment variables. More information in the
 # Basic usage
 Shellm provides a command named `shellm`, as well as subcommands. You can call
 them with `shellm SUBCOMMAND [ARGS]`. If shellm can find a command named
-shellm-SUBCOMMAND, it will execute it.
+shellm-SUBCOMMAND, it will execute it. If not, if will simply run the provided
+SUBCOMMAND in the shellm user directory (where your profile is).
 
-It means that you can add subcommands to shellm by simply declaring a new
+It also means that you can add subcommands to shellm by simply declaring a new
 function, for example `shellm-do-this`, or adding a script in the path called
 `shellm-do-that`, and call them with `shellm do-this` or `shellm do-that`.
 
 Some of the already available subcommands are:
 - `debug`: run a script with debug mode. For a better output, you can set your
   PS4 prompt. See an example [here](Compdoc#debug).
-- `delete`: delete a file in your `bin` directory.
 - `init`: create a new project skeleton.
 - `load`: load a specific profile.
-- `open`: open an existing script or library file for edition.
 - `new`: create a new script in your `bin` directory from a template,
   open it for modification and make it executable. The script will already be
   accessible on the command line.
-- `rename`: rename an existing file in your `bin` directory.
 
 ---
 
