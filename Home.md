@@ -29,7 +29,7 @@ Comprehensive documentation
 # Download
 For now shellm is only on GitHub:
 
-`git clone https://github.com/Pawamoy/shellm.git ~/.shellm`
+`git clone https://github.com/pawamoy/shellm.git ~/.shellm`
 
 # Installation
 Shellm does not need to be installed: once you cloned it, you just have to
