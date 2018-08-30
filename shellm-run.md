@@ -1,5 +1,5 @@
-## Name
-**shellm-run** - Load shellm then run a command.
+## shellm-run
+Load shellm then run a command.
 
 - [Usage](#usage)
 

@@ -1,5 +1,5 @@
-## Name
-**shellm.sh** - Find a library file.
+## shellm.sh
+Find a library file.
 
 - [Standard Error](#standard-error)
 
