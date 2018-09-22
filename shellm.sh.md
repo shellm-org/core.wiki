@@ -95,11 +95,11 @@ in this process' data file.
 - **`NAME`**: The source name, e.g. `shellm/home/lib/home.sh`.
 
 ---
-### `__shellm_time_print [PID]`
-Pretty-print the loading time for each source for the current shell process.
+### `shellm-print-loadtime [PID]`
+Pretty-print the loading time for each source for a given shell process.
 
 #### Arguments
-- **`PID`**: The PID of a shell process.
+- **`PID`**: The PID of a shell process (default to $$).
 
 
 ---
