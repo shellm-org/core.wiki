@@ -22,4 +22,5 @@ It actually runs `basher package-path shellm/core/lib/shellm.sh`.
 
 
 
-<hr><small>Wiki page generated with <a href="https://github.com/pawamoy/shellman">shellman</a></small>
+---
+*Wiki page generated with [shellman](https://github.com/pawamoy/shellman).*

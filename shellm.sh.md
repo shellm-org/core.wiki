@@ -1,4 +1,8 @@
 ## Environment Variables
+- *`SHELLM_TIME`*:
+  If set, shellm will measure the loading time for each library
+  file sourced in the current process. You will then be able to
+  print this information with the command `shellm-print-loadtime`.
 - *`__SHELLM_LIBSTACK`*:
   The current stack of sources being loaded.
 - *`SHELLM_SOURCES`*:
@@ -101,6 +105,12 @@ Pretty-print the loading time for each source for a given shell process.
 #### Arguments
 - **`PID`**: The PID of a shell process (default to $$).
 
+#### Return codes
+- **`1`**: Data file for the given PID does not exist.
+
+#### See also
+- The SHELLM_TIME environment variable.
+
 
 ---
 ### `__shellm_source <NAME> <ABS_PATH>`
@@ -138,4 +148,5 @@ and sources each one of them.
 
 
 
-<hr><small>Wiki page generated with <a href="https://github.com/pawamoy/shellman">shellman</a></small>
+---
+*Wiki page generated with [shellman](https://github.com/pawamoy/shellman).*
